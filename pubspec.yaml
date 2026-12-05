@@ -1,0 +1,28 @@
+name: localify
+description: Offline local music player
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.10.4
+  audio_service: ^0.18.18
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  drift: ^2.26.0
+  drift_flutter: ^0.2.4
+  audio_session: ^0.2.2
+  on_audio_query: ^2.9.0
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.5.3
+  cupertino_icons: ^2.0.0
+flutter:
+  uses-material-design: true
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.26.0
+  build_runner: ^2.4.15
+  flutter_launcher_icons: ^0.14.4

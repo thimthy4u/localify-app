@@ -1,0 +1,6 @@
+import 'package:flutter/material.dart';
+class HomeScreen extends StatelessWidget {
+  final int count; final String message; final VoidCallback onLiked,onAlbums,onArtists,onRecent; final List<Widget> tracks;
+  const HomeScreen({super.key,required this.count,required this.message,required this.onLiked,required this.onAlbums,required this.onArtists,required this.onRecent,required this.tracks});
+  @override Widget build(BuildContext context)=>ListView(padding:const EdgeInsets.only(top:12),children:[Padding(padding:const EdgeInsets.all(16),child:Text('Your music · $count songs',style:const TextStyle(fontSize:26,fontWeight:FontWeight.bold))),Padding(padding:const EdgeInsets.symmetric(horizontal:16),child:Wrap(spacing:8,runSpacing:8,children:[ActionChip(avatar:const Icon(Icons.favorite),label:const Text('Liked songs'),onPressed:onLiked),ActionChip(avatar:const Icon(Icons.album),label:const Text('Albums'),onPressed:onAlbums),ActionChip(avatar:const Icon(Icons.person),label:const Text('Artists'),onPressed:onArtists),ActionChip(avatar:const Icon(Icons.history),label:const Text('Recently played'),onPressed:onRecent)])),if(message.isNotEmpty)Padding(padding:const EdgeInsets.all(16),child:Text(message)),...tracks]);
+}

@@ -1,0 +1,6 @@
+# Localify v1
+Android-first offline music player, feature-first starter. Requires Flutter and Android SDK. Run `bash setup.sh`, then `flutter run`. Setup generates Android scaffold and Drift generated Dart code. No server or account required.
+
+Implemented source: MediaStore scan, SQLite track index and JSON-backed favorites/playlists/history in Drift, Riverpod dependency injection, GoRouter app entry, independent audio handler with background playback and timer, album/artist grouping, search, mini player and playlist creation/removal. Android permission and service manifest configured by setup.
+
+Limitations: Flutter SDK unavailable during packaging; dependency resolution, compilation and device playback are unverified. Playlist membership is stored as JSON in SQLite rather than fully normalized tables. Playlist renaming/reordering, folder browser, queue persistence, lyrics, crossfade, equalizer, dynamic artwork colors and timer fade/custom duration are not implemented. End-of-track timer pauses on transition, not sample-accurate. No guarantee of timer execution after Android kills the service. The on_audio_query plugin may require a namespace compatibility fix with newer Android Gradle versions; inspect actual build error before changing dependencies.
