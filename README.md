@@ -1,8 +1,7 @@
 
 <div align="center">
-<img src="./assets/icons/app_icon.png" alt="Localify Logo" width="180">
+    <img src="./assets/icons/app_icon.png" alt="Localify Logo" width="180">
 
-  <img src="assets/app_icon.webp" width="150" alt="Localify Logo" />
 
   # Localify
 
